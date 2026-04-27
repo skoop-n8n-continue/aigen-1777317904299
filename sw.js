@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'skoop-app-aigen-1777317164014';
+const CACHE_NAME = 'skoop-app-aigen-1777317904299';
 
 const NETWORK_ONLY_HOSTS = [
   'timeapi.io',
